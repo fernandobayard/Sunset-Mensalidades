@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Mensalidades",
+  "description": "Aplicativo interno para controle de pagamentos, gestão de alunos e relatórios financeiros.",
+  "requestFramePermissions": []
+}
